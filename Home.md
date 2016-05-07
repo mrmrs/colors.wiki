@@ -1,0 +1,20 @@
+## Colors
+name | hex | rgb
+--- | --- | ---
+Navy | #001f3f | 0,31,63
+Blue | #0074D9 | 0,116,217
+Aqua | #7FDBFF | 127,219,255
+Teal | #39CCCC | 57,204,204
+Olive | #3D9970 | 61,153,112
+Green | #2ECC40 | 46,204,64
+Lime | #01FF70 | 1,255,112
+Yellow | #FFDC00 | 255,220,0
+Orange | #FF851B | 255,133,27
+Red | #FF4136 | 255,65,54
+Maroon | #85144b | 133,20,75
+Fuchsia | #F012BE | 240,18,190
+Purple | #B10DC9 | 177,13,201
+Black | #111111 | 17,17,17
+Gray | #AAAAAA | 170,170,170
+Silver | #DDDDDD | 221,221,221
+White | #FFFFFF | 255,255,255
